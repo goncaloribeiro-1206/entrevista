@@ -1,0 +1,20 @@
+# General
+.DS_Store
+.VSCode/
+.idea/
+
+# Backend (.NET)
+backend/bin/
+backend/obj/
+backend/.vs/
+backend/*.user
+backend/appsettings.Development.json
+
+# Frontend (Node.js)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
