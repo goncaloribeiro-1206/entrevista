@@ -71,7 +71,7 @@ No frontend, basta fazer login com estes dados no formulário.
 
 ### Endpoints principais de tarefas
 
-- `GET /tasks` – lista todas as tarefas (role autenticada).
+- `GET /tasks` – lista todas as tarefas (com filtro opcional `?status=Pending|InProgress|Done`).
 - `POST /tasks` – cria tarefa (member, manager, admin).
 - `PUT /tasks/{id}` – atualiza tarefa:
   - **admin**: qualquer tarefa.
